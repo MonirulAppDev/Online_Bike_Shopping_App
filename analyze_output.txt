@@ -1,0 +1,44 @@
+﻿Analyzing online_bike_shopping_app...                           
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\cart_screen.dart:160:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\cart_screen.dart:260:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\cart_screen.dart:262:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\cart_screen.dart:341:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\cart_screen.dart:414:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\detail_screen.dart:157:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\detail_screen.dart:169:37 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\detail_screen.dart:186:37 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\detail_screen.dart:186:41 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\detail_screen.dart:426:43 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\home_screen.dart:101:24 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\home_screen.dart:101:28 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:297:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:309:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\home_screen.dart:329:49 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\screens\home_screen.dart:352:43 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\screens\home_screen.dart:352:47 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\main_screen.dart:103:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\main_screen.dart:117:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\bike_card.dart:31:35 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\widgets\bike_card.dart:78:35 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\widgets\bike_card.dart:78:39 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\bike_card.dart:91:45 - deprecated_member_use
+   info - Unnecessary use of string interpolation - lib\widgets\bike_card.dart:142:13 - unnecessary_string_interpolations
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\bottom_nav_bar.dart:23:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\bottom_nav_bar.dart:93:38 - deprecated_member_use
+   info - Unnecessary braces in a string interpolation - lib\widgets\cart_item_tile.dart:65:22 - unnecessary_brace_in_string_interps
+   info - Unnecessary use of multiple underscores - lib\widgets\cart_item_tile.dart:69:31 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\widgets\cart_item_tile.dart:69:35 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\category_chip.dart:37:49 - deprecated_member_use
+
+flutter : 30 issues found. (ran in 1.8s)
+At line:1 char:1
++ flutter analyze 2>&1 | Out-File 
+-FilePath analyze_output.txt -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+NotSpecified:     (30 issues found. (ran 
+in 1.8s):String)     [], RemoteException
+    + FullyQualifiedErrorId : 
+NativeCommandE    rror
+ 
